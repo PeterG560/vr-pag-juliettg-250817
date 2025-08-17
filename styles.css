@@ -1,0 +1,18 @@
+:root{
+  --company-grey:#D9D9D9;
+  --border:#000;
+  --font: Calibri, Arial, Helvetica, sans-serif;
+  --cell-w: 56px;
+  --cell-h: 40px;
+}
+*{box-sizing:border-box;}
+html,body{margin:0;padding:16px;background:#fff;font-family:var(--font);}
+.table-wrap{max-width:1200px;margin:0 auto;}
+table{border-collapse:collapse;border:1px solid var(--border);table-layout:fixed;width:calc(17 * var(--cell-w));}
+td{border:1px solid #777;width:var(--cell-w);height:var(--cell-h);text-align:center;vertical-align:middle;font-size:11px;color:#000;}
+/* Header fonts B1–Q1 */
+thead td{font-weight:bold;font-size:12px;color:#000;}
+/* Company grey C2–E11 */
+tbody td.company-grey{background:var(--company-grey);}
+/* Row 12 footer (menu row) — keep as India style with merged cells */
+tfoot td{border:3px double var(--border);background:var(--company-grey);font-weight:bold;font-size:11px;}
